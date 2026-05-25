@@ -9,11 +9,11 @@ An end-to-end data analytics project based on the **Olist Brazilian E-Commerce d
 This project analyzes over **96,000 orders** from a Brazilian e-commerce platform to uncover insights around revenue trends, delivery performance, customer behavior, and seller rankings.
 
 **Key metrics from the dataset:**
-- 💰 Total Revenue: **R$ 13.59M**
-- 📦 Total Orders: **96K**
-- 🛍️ AVG Order Value: **R$ 140.88**
-- 🚚 AVG Delivery Time: **12.52 days**
-- ⚠️ Late Delivery Rate: **8%**
+- 💰 Total Revenue: **19 670 276**
+- 📦 Total Orders: **95 831**
+- 🛍️ AVG Order Value: **205.26**
+- 🚚 AVG Delivery Time: **11.98 days**
+- ⚠️ Late Delivery Rate: **7.71%**
 - ⭐ AVG Review Score: **4.08 / 5**
 
 ---
@@ -36,6 +36,7 @@ E-commerce/
 │
 ├── power bi/
 │   └── dashboard.pbix              # Power BI dashboard file
+│   └── dashboard_screenshot.jpg   # Power BI dashboard screenshot
 │
 ├── sql/
 │   ├── schema.sql                  # Database schema (CREATE TABLE statements)
@@ -152,7 +153,7 @@ The dataset contains real anonymized commercial data from Olist, a Brazilian e-c
 
 ## 💡 Key Business Insights
 
-- **Health & Beauty** is the highest revenue-generating category
+- **Bed and bath_table** is the highest revenue-generating category
 - **~97% of customers are one-time buyers**, indicating low retention
 - **Credit card** is the dominant payment method
 - Northern states (RR, AP, AM) experience significantly **longer delivery times**
